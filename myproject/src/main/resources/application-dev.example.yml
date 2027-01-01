@@ -1,0 +1,24 @@
+config:
+  database:
+    db-driver-class: com.mysql.cj.jdbc.Driver
+    db-type: mysql
+    db-host: ${DB_HOST:127.0.0.1}
+    db-port: ${DB_PORT:3306}
+    db-username: ${DB_USER:root}
+    db-password: ${DB_PASSWORD:}
+    db-name: ${DB_NAME:attendance}
+spring:
+  redis:
+    host: ${REDIS_HOST:127.0.0.1}
+    port: ${REDIS_PORT:6379}
+    password: ${REDIS_PASSWORD:}
+    database: 1
+  servlet:
+    multipart:
+      max-file-size: 100MB
+      max-request-size: 500MB
+  mail:
+    host: ${MAIL_HOST:localhost}
+    username: ${MAIL_USERNAME:}
+    password: ${MAIL_PASSWORD:}
+    default-encoding: utf-8

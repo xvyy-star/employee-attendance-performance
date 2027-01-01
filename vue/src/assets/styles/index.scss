@@ -1,0 +1,13 @@
+@use "./variables" as *;
+
+:export {
+  mainOperaBack: $mainOperaBack;
+  mainOperaColor: $mainOperaColor;
+  hoverOperaBack: $hoverOperaBack;
+  hoverOperaColor: $hoverOperaColor;
+  defaultOperaBack: $defaultOperaBack;
+  defaultOperaColor: $defaultOperaColor;
+  hoverDefaultOperaBack: $hoverDefaultOperaBack;
+  hoverDefaultOperaColor: $hoverDefaultOperaColor;
+  mainBack: $mainBack;
+}
